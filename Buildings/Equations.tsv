@@ -1,0 +1,14 @@
+
+name	definition	description	parameterid	parametername	unit	input-parameter	output-parameter	
+"DissR"	"(ustar^3)/(kappa*(z + z0))"	""	""	"DissR"	""	#f	#f	
+"RConst"	"IF((9.793*z0/0.5)>ElementWallDistance,9.739*z0/ElementWallDistance,0.5)"	""	""	"RConst"	""	#f	#f	
+"RHeight"	"IF((9.793*z0/0.5)>ElementWallDistance,ElementWallDistance,9.739*z0/0.5)"	""	""	"RHeight"	""	#f	#f	
+"TurbKunEnergy"	"(ustar*ustar)/sqrt(c_mu)"	""	""	"TurbKunEnergy"	""	#f	#f	
+"Ulog"	"(ustar/kappa)*log((z+z0)/z0)"	""	""	"Ulog"	""	#f	#f	
+"Upot"	"Uref*(z/0.2[m])^alpha"	""	""	"Upot"	""	#f	#f	
+"Uref"	"7.471925 [m/s]"	""	""	"Uref"	""	#f	#f	
+"alpha"	"0.3381944"	""	""	"alpha"	""	#f	#f	
+"c_mu"	"0.09"	""	""	"c_mu"	""	#f	#f	
+"kappa"	"0.4"	""	""	"kappa"	""	#f	#f	
+"ustar"	"0.989[m/s]"	""	""	"ustar"	""	#f	#f	
+"z0"	"0.007522823 [m]"	""	""	"z0"	""	#f	#f	
